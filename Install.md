@@ -15,7 +15,7 @@ apt-get update && apt-get -y upgrade
 apt-get install git cmake build-essential libboost-all-dev
 ```
 
-### Installing [igclib](https://github.com/igclib/igclib.git)
+### Building and installing igclib
 
 ```
 git clone https://github.com/igclib/igclib.git --recurse-submodules
