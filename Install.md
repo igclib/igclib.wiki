@@ -1,10 +1,6 @@
 # Installing
 
-To use `igclib`, you can either use a compiled release or build the project from source.
-
-## Using a release
-
-- soon ™
+To use `igclib`, it is preferable to build the project from source. This is explained in the following steps.
 
 ## Building from source
 
