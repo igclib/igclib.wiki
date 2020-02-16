@@ -25,8 +25,7 @@ apt-get install git cmake build-essential libboost-all-dev
 git clone git://git.code.sourceforge.net/p/geographiclib/code geographiclib
 mkdir geographiclib/build && cd geographiclib/build
 cmake ..
-make -j $(nproc)
-make install
+make -j $(nproc) install
 ```
 
 ### Installing [nlohmann/json](https://github.com/nlohmann/json.git)
