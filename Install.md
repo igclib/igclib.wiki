@@ -16,17 +16,14 @@ In order to build the project from source, you will need some base tools.
 
 ```
 apt-get update
-apt-get install unzip wget git cmake libboost-all-dev
+apt-get install git cmake libboost-all-dev
 ```
 
 ### Installing [GeographicLib](https://geographiclib.sourceforge.io/)
 
 ```
-wget https://sourceforge.net/projects/geographiclib/files/distrib/GeographicLib-1.50.1.tar.gz
-tar xfpz GeographicLib-1.50.1.tar.gz
-unzip -q GeographicLib-1.50.1.zip
-cd GeographicLib-1.50.1
-mkdir build && cd build
+git clone git://git.code.sourceforge.net/p/geographiclib/code geographiclib
+mkdir geographiclib/build && cd geographiclib/build
 cmake ..
 make -j $(nproc)
 make install
