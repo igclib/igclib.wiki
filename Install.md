@@ -19,30 +19,10 @@ apt-get update && apt-get upgrade
 apt-get install git cmake build-essential libboost-all-dev
 ```
 
-### Installing [GeographicLib](https://geographiclib.sourceforge.io/)
-
-```
-git clone git://git.code.sourceforge.net/p/geographiclib/code geographiclib
-mkdir geographiclib/build && cd geographiclib/build
-cmake ..
-make -j $(nproc) install
-```
-
-### Installing [nlohmann/json](https://github.com/nlohmann/json.git)
-
-```
-git clone https://github.com/nlohmann/json.git
-cd json
-git checkout v3.7.3
-mkdir build && cd build
-cmake ..
-make -j $(nproc) install
-```
-
 ### Installing [igclib](https://github.com/igclib/igclib.git)
 
 ```
-git clone https://github.com/igclib/igclib.git
+git clone https://github.com/igclib/igclib.git --recurse-submodules
 mkdir igclib/build && cd igclib/build
 cmake ..
 make -j $(nproc) install
