@@ -1,6 +1,6 @@
 # Installing
 
-To use `igclib`, it is preferable to build the project from source. This is explained in the following steps.
+To use `igclib`, it is preferable to build the project from source.
 
 ## Building from source
 
