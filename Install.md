@@ -15,7 +15,7 @@ The following installation process has been tested on a clean Ubuntu 18.04 conta
 In order to build the project from source, you will need some base tools.
 
 ```
-apt-get update
+apt-get update && apt-get upgrade
 apt-get install git cmake libboost-all-dev
 ```
 
