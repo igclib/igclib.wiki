@@ -15,7 +15,7 @@ $ cat flight.json
         "score": 372.2292,
         "style": "FAI Triangle"
     },
-"infractions": {
+    "infractions": {
         "COEUR PARC ECRINS": [
             {
                 "agl": 0,
@@ -24,6 +24,7 @@ $ cat flight.json
                 "lon": 6.900733333333333
             },
             ...
-         ]
+        ]
+    }
 }
 ```
