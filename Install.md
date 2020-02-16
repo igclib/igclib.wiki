@@ -36,17 +36,14 @@ cd json
 git checkout v3.7.3
 mkdir build && cd build
 cmake ..
-make -j $(nproc)
-make install
+make -j $(nproc) install
 ```
 
 ### Installing [igclib](https://github.com/igclib/igclib.git)
 
 ```
 git clone https://github.com/igclib/igclib.git
-cd igclib
-mkdir build && cd build
+mkdir igclib/build && cd igclib/build
 cmake ..
-make -j $(nproc)
-(make install)
+make -j $(nproc) install
 ```
