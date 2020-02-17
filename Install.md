@@ -23,3 +23,16 @@ mkdir igclib/build && cd igclib/build
 cmake ..
 make -j $(nproc) install
 ```
+
+You should be good to go. You can verify your installation by running `igclib version`.
+
+```
+$ igclib version
+igclib v0.1.0
+```
+
+### More info
+
+A brief explanation of why each library is used.
+
+[Boost]()
