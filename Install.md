@@ -35,7 +35,7 @@ igclib v0.1.0
 
 A brief explanation of why each library is used.
 
-*[Boost]()
-*[GeographicLib]()
-*[nlohmann/json]()
-*[cpr]()
+* [Boost]()
+* [GeographicLib]()
+* [nlohmann/json]()
+* [cpr]()
