@@ -12,7 +12,7 @@ In order to build the project from source, you will need some base tools.
 
 ```
 apt-get update && apt-get -y upgrade
-apt-get install git cmake build-essential libboost-all-dev
+apt-get install git cmake build-essential libboost-all-dev libssl-dev
 ```
 
 ### Building and installing `igclib`
