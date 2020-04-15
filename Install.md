@@ -13,7 +13,7 @@ In order to build the project from source, you will need some base tools.
 ```
 apt-get update
 apt-get -y upgrade
-apt-get -y install git cmake build-essential libboost-all-dev libssl-dev libeigen3-dev
+apt-get -y install git cmake build-essential libboost-all-dev libssl-dev
 ```
 
 ### Building and installing `igclib`
@@ -44,3 +44,5 @@ A brief explanation of why each library is used.
   - JSON serialization of output files
 * [cpr](https://whoshuu.github.io/cpr/)
   - API requests : ground relative altitudes of flight
+* [dlib](http://dlib.net/)
+  - Nonlinear optimization for distance minimization
