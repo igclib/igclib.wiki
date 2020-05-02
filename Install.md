@@ -44,5 +44,3 @@ A brief explanation of why each library is used.
   - JSON serialization of output files
 * [cpr](https://whoshuu.github.io/cpr/)
   - API requests : ground relative altitudes of flight
-* [dlib](http://dlib.net/)
-  - Nonlinear optimization for distance minimization
